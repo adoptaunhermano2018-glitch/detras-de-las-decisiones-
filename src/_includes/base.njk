@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if home %}{{ site.nombre }}{% else %}{{ title }} · {{ site.nombre }}{% endif %}</title>
+<meta name="description" content="{{ description or site.descripcion }}">
+{% if home %}<script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('intro')||matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('sin-intro')}catch(e){}</script>{% endif %}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;800&family=Newsreader:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header class="top wrap">
+  <a class="marca" href="/">{{ site.nombre }}</a>
+  <nav><a href="/sobre/">Sobre el proyecto</a><a href="/#suscribirse">Suscribirse</a></nav>
+</header>
+<main>{{ content | safe }}</main>
+<footer class="wrap">{{ site.eslogan }}</footer>
+</body>
+</html>

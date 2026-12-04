@@ -1,0 +1,30 @@
+backend:
+  name: github
+  repo: TU_USUARIO/TU_REPOSITORIO   # <- cámbialo por tu repositorio de GitHub
+  branch: main
+local_backend: true
+locale: es
+media_folder: src/images/uploads
+public_folder: /images/uploads
+collections:
+  - name: articulos
+    label: Artículos
+    label_singular: Artículo
+    folder: src/posts
+    create: true
+    extension: md
+    slug: "{{slug}}"
+    summary: "{{title}} ({{seccion}})"
+    fields:
+      - { label: Título, name: title, widget: string }
+      - { label: Fecha, name: date, widget: datetime, date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD" }
+      - label: Sección
+        name: seccion
+        widget: select
+        options: ["Decisiones empresariales", "Decisiones de poder", "Errores de juicio", "Puntos sin retorno"]
+      - { label: Resumen, name: description, widget: text, hint: "Una o dos frases. Aparece en la portada." }
+      - { label: Borrador, name: borrador, widget: boolean, default: true, hint: "Desactívalo para publicar." }
+      - label: Texto
+        name: body
+        widget: markdown
+        default: "## El escenario\n\n## El protagonista\n\n## Las alternativas\n\n## La decisión\n\n## Las señales\n\n## El desenlace\n\n## La reflexión\n"

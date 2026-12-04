@@ -1,0 +1,51 @@
+:root{--bg:#F5F6F7;--tx:#16181B;--mu:#5B616A;--ln:#D8DBDF;--ac:#B26E00;--sans:"Archivo",system-ui,sans-serif;--serif:"Newsreader",Georgia,serif}
+@media(prefers-color-scheme:dark){:root{--bg:#0F1113;--tx:#E9EAEC;--mu:#9AA0A8;--ln:#26292D;--ac:#E5A83A}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:18px/1.6 var(--serif);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.wrap{max-width:720px;margin:0 auto;padding-left:20px;padding-right:20px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:18px;padding-bottom:18px;font:500 15px var(--sans)}
+.top .marca{font-weight:800;text-decoration:none;letter-spacing:-.01em}
+.top nav{display:flex;gap:20px}
+.top nav a{color:var(--mu);text-decoration:none}
+.top nav a:hover{color:var(--tx)}
+.hero{padding-top:64px;padding-bottom:28px}
+.hero h1{font:800 clamp(2.2rem,6vw,3.6rem)/1.05 var(--sans);letter-spacing:-.03em;margin:0 0 16px}
+.hero p{color:var(--mu);font-size:1.15rem;margin:0}
+.secciones{display:flex;flex-wrap:wrap;gap:8px 20px;padding-bottom:20px;font:500 15px var(--sans)}
+.secciones a{color:var(--mu);text-decoration:none;border-bottom:2px solid var(--ln)}
+.secciones a:hover{color:var(--tx);border-color:var(--ac)}
+.fila{padding:28px 0;border-top:1px solid var(--ln)}
+.kicker{font:500 14px var(--sans);color:var(--ac)}
+.fila h2{font:800 1.6rem/1.2 var(--sans);letter-spacing:-.02em;margin:6px 0}
+.fila:first-child h2{font-size:2.2rem}
+.fila h2 a{text-decoration:none}
+.fila p{margin:0 0 10px;color:var(--mu)}
+.meta{display:flex;flex-wrap:wrap;gap:4px 16px;font:400 14px var(--sans);color:var(--mu)}
+.meta a{color:var(--ac);text-decoration:none;font-weight:500}
+.articulo{padding-top:40px;padding-bottom:24px}
+.articulo h1{font:800 clamp(2rem,5vw,3rem)/1.1 var(--sans);letter-spacing:-.03em;margin:14px 0}
+.resumen{font-size:1.3rem;line-height:1.45;color:var(--mu);margin:0 0 28px}
+.texto{font-size:1.2rem;line-height:1.75}
+.texto h2{font:800 1.5rem/1.25 var(--sans);letter-spacing:-.02em;margin:2.2em 0 .5em}
+.texto blockquote{margin:1.6em 0;padding-left:20px;border-left:3px solid var(--ac);font-style:italic}
+.texto img{max-width:100%;height:auto}
+.progreso{position:fixed;top:0;left:0;right:0;height:3px;background:var(--ac);transform:scaleX(0);transform-origin:0 50%;z-index:50}
+.suscribir{max-width:720px;margin:40px auto;padding:28px 20px 0;border-top:1px solid var(--ln)}
+.suscribir h2{font:800 1.4rem var(--sans);letter-spacing:-.02em;margin:0 0 6px}
+.suscribir p{margin:0 0 16px;color:var(--mu)}
+.suscribir form{display:flex;flex-wrap:wrap;gap:8px}
+.suscribir input[type=email]{flex:1 1 220px;padding:12px 14px;font:16px var(--sans);border:1px solid var(--ln);border-radius:6px;background:transparent;color:inherit}
+.suscribir button{padding:12px 20px;font:700 16px var(--sans);background:var(--tx);color:var(--bg);border:0;border-radius:6px;cursor:pointer}
+.suscribir .hp{display:none}
+footer{padding-top:32px;padding-bottom:48px;font:14px var(--sans);color:var(--mu)}
+/* Intro: el título pasa de abajo hacia arriba, como un tren */
+.intro{position:fixed;inset:0;background:#000;z-index:100;overflow:hidden;cursor:pointer;transition:opacity .6s}
+.intro.sale{opacity:0}
+.vagon{position:absolute;inset:0;display:grid;place-items:center;padding:0 5vw;text-align:center;color:#fff;font:800 clamp(2.4rem,9vw,7rem)/1 var(--sans);letter-spacing:-.03em;transform:translateY(100%);animation:tren 3.4s cubic-bezier(.25,.55,.75,.45) forwards}
+.vagon.chico{font:500 clamp(.9rem,2.4vw,1.4rem) var(--sans);letter-spacing:.04em;color:#9aa0a8;animation-delay:.4s;margin-top:12vh}
+@keyframes tren{to{transform:translateY(-100%)}}
+html:not(.js) .intro,.sin-intro .intro{display:none}
+.js:not(.sin-intro) body{overflow:hidden}
+@media(prefers-reduced-motion:reduce){.vagon{animation:none}}

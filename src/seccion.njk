@@ -1,0 +1,26 @@
+---
+layout: base.njk
+pagination:
+  data: secciones
+  size: 1
+  alias: s
+permalink: "/seccion/{{ s.nombre | slugify }}/"
+eleventyComputed:
+  title: "{{ s.nombre }}"
+  description: "{{ s.descripcion }}"
+---
+<section class="hero wrap">
+  <h1>{{ s.nombre }}</h1>
+  <p>{{ s.descripcion }}</p>
+</section>
+<section class="lista wrap">
+  {% for p in collections.posts | deSeccion(s.nombre) %}
+  <article class="fila">
+    <h2><a href="{{ p.url }}">{{ p.data.title }}</a></h2>
+    <p>{{ p.data.description }}</p>
+    <div class="meta"><span>{{ p.date | fecha }}</span></div>
+  </article>
+  {% else %}
+  <p>Todavía no hay artículos en esta sección.</p>
+  {% endfor %}
+</section>

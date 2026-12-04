@@ -1,0 +1,16 @@
+---
+layout: base.njk
+---
+<div class="progreso" id="progreso" aria-hidden="true"></div>
+<article class="articulo wrap">
+  <div class="meta">
+    <a href="/seccion/{{ seccion | slugify }}/">{{ seccion }}</a>
+    <span>{{ page.date | fecha }}</span>
+    <span>{{ content | striptags | lectura }} min de lectura</span>
+  </div>
+  <h1>{{ title }}</h1>
+  <p class="resumen">{{ description }}</p>
+  <div class="texto">{{ content | safe }}</div>
+</article>
+{% include "suscripcion.njk" %}
+<script>(function(){var b=document.getElementById('progreso');function u(){var h=document.documentElement,m=h.scrollHeight-h.clientHeight;b.style.transform='scaleX('+(m>0?Math.min(1,h.scrollTop/m):0)+')'}addEventListener('scroll',u,{passive:true});u()})()</script>
