@@ -23,6 +23,7 @@ collections:
         widget: select
         options: ["Decisiones empresariales", "Decisiones de poder", "Errores de juicio", "Puntos sin retorno"]
       - { label: Resumen, name: description, widget: text, hint: "Una o dos frases. Aparece en la portada." }
+      - { label: Imagen de portada, name: portada, widget: image, required: false, hint: "Aparece junto al título en la portada. Usa .jpg o .png." }
       - { label: Borrador, name: borrador, widget: boolean, default: true, hint: "Desactívalo para publicar." }
       - label: Texto
         name: body
