@@ -13,10 +13,13 @@ home: true
 <section class="lista wrap">
   {% for p in collections.posts %}
   <article class="fila">
-    <div class="kicker">{{ p.data.seccion }}</div>
-    <h2><a href="{{ p.url }}">{{ p.data.title }}</a></h2>
-    <p>{{ p.data.description }}</p>
-    <div class="meta"><span>{{ p.date | fecha }}</span><span>{{ p.content | striptags | lectura }} min de lectura</span></div>
+    <div class="fila-texto">
+      <div class="kicker">{{ p.data.seccion }}</div>
+      <h2><a href="{{ p.url }}">{{ p.data.title }}</a></h2>
+      <p>{{ p.data.description }}</p>
+      <div class="meta"><span>{{ p.date | fecha }}</span><span>{{ p.content | striptags | lectura }} min de lectura</span></div>
+    </div>
+    {% if p.data.portada %}<a class="miniatura" href="{{ p.url }}" tabindex="-1" aria-hidden="true"><img src="{{ p.data.portada }}" alt="" loading="lazy"></a>{% endif %}
   </article>
   {% else %}
   <p>Aún no hay artículos publicados. Escribe el primero desde <a href="/admin/">el panel</a>.</p>
