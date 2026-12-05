@@ -49,3 +49,9 @@ footer{padding-top:32px;padding-bottom:48px;font:14px var(--sans);color:var(--mu
 html:not(.js) .intro,.sin-intro .intro{display:none}
 .js:not(.sin-intro) body{overflow:hidden}
 @media(prefers-reduced-motion:reduce){.vagon{animation:none}}
+/* Imagen de portada en la lista */
+.fila{display:flex;gap:24px;align-items:flex-start}
+.fila-texto{flex:1;min-width:0}
+.miniatura{flex:0 0 168px;display:block;aspect-ratio:3/2;overflow:hidden;border-radius:4px;background:var(--ln)}
+.miniatura img{width:100%;height:100%;object-fit:cover;display:block}
+@media(max-width:560px){.fila{flex-direction:column-reverse}.miniatura{flex:none;width:100%}}
