@@ -3,6 +3,7 @@ title: 'Theranos: cuando el ego, la ambición y la presión terminan atrapando a
 date: 2026-12-04
 seccion: Decisiones empresariales
 description: La historia de Theranos y Elizabeth Holmes revela cómo la ambición, el ego y la presión por alcanzar el éxito pueden llevar a una empresa a perder de vista la realidad. Un análisis sobre las decisiones, los errores ignorados y la importancia de la evidencia, la supervisión y la responsabilidad empresarial.
+portada: /images/uploads/Elizabeth Holmes.png
 borrador: false
 ---
 
