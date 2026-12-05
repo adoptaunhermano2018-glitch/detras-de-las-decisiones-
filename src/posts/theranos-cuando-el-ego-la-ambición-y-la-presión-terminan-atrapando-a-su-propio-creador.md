@@ -102,5 +102,20 @@ Porque una innovación puede sobrevivir a un fracaso.
 
 **«La confianza, la credibilidad y la responsabilidad, en cambio, pueden ser mucho más difíciles de recuperar».** 
 
+## **Elizabeth Holmes: las decisiones detrás del fracaso de Theranos**
 
-#####
+DECISIONES EMPRESARIALES
+
+**Fuentes y referencias documentales**
+
+Referencias institucionales y periodísticas consultadas.
+
+**Sobre el autor**
+
+Ernesto Díaz
+
+Fundador y editor de _Detrás de las decisiones_.
+
+DETRÁS DE LAS DECISIONES
+
+_Las decisiones explican los resultados._
